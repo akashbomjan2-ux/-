@@ -1,0 +1,19 @@
+
+{
+  "name": "महिला वचत सहकारी",
+  "short_name": "महिला वचत",
+  "description": "Digital Portal for Mahila Bachhat & Loan Cooperative Group",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#065f46",
+  "theme_color": "#065f46",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2830/2830284.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

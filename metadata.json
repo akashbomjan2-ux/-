@@ -1,0 +1,8 @@
+{
+  "name": "Mahila Bachhat & Loan Cooperative Group",
+  "description": "Digital Portal for Mahila Bachhat & Loan Cooperative Group, Bardibas-11, Banke Suke Danda, Mahottari. Established 2062.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
